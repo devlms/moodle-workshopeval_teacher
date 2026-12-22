@@ -22,6 +22,7 @@ global $CFG;
 require_once($CFG->dirroot . '/mod/workshop/locallib.php');
 require_once($CFG->dirroot . '/mod/workshop/eval/teacher/lib.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\workshop_teacher_evaluation::class)]
 /**
  * Tests for grading reviewers against the teacher's assessment.
  *
@@ -142,6 +143,7 @@ final class evaluation_test extends \advanced_testcase {
         ];
     }
 
+    #[\PHPUnit\Framework\Attributes\DataProvider('strictness_provider')]
     /**
      * Each strictness level scales the distance.
      *

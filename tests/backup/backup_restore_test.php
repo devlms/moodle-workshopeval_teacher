@@ -21,6 +21,8 @@ defined('MOODLE_INTERNAL') || die();
 global $CFG;
 require_once($CFG->libdir . '/phpunit/classes/restore_date_testcase.php');
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\backup_workshopeval_teacher_subplugin::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\restore_workshopeval_teacher_subplugin::class)]
 /**
  * Backup and restore of the evaluation settings.
  *
